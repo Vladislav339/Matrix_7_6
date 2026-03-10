@@ -1,0 +1,3 @@
+C:/Users/user/Desktop/MatrixLibTask/lib/build/CMakeFiles/shared-matrixlib.dir
+C:/Users/user/Desktop/MatrixLibTask/lib/build/CMakeFiles/edit_cache.dir
+C:/Users/user/Desktop/MatrixLibTask/lib/build/CMakeFiles/rebuild_cache.dir
